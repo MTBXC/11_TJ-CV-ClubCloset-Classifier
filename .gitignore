@@ -1,0 +1,14 @@
+﻿# Generated locally and competition-specific outputs
+*.csv
+*.zip
+*.npy
+*.h5
+*.weights.h5
+*.env
+*token*
+/kaggle/
+/runs/
+/runs_*/
+/kernel_*/
+__pycache__/
+.ipynb_checkpoints/
